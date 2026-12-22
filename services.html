@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="theme-color" content="#1686cb">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Custom GPS Tracker Development | Pretrace</title>
+<meta name="description" content="Hardware, firmware, sensor and platform engineering on top of Pretrace standard trackers, with production coordination and certification support for volume projects.">
+<link rel="canonical" href="https://pretrace.com/services">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pretrace">
+<meta property="og:title" content="Custom GPS Tracker Development &amp; Engineering Services">
+<meta property="og:description" content="Hardware, firmware and platform engineering on proven trackers, with production coordination and certification support.">
+<meta property="og:url" content="https://pretrace.com/services">
+<meta property="og:image" content="https://pretrace.com/assets/img/services-banner-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/style.css?v=20261222c">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<!-- Google tag (gtag.js) -->
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://www.google-analytics.com">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1CVH8YY3KS"></script>
+<script>
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ var pretraceConsent = 'denied';
+ try { pretraceConsent = localStorage.getItem('pretrace-consent') || 'denied'; } catch (e) {}
+ gtag('consent', 'default', {
+ ad_storage: 'denied',
+ ad_user_data: 'denied',
+ ad_personalization: 'denied',
+ analytics_storage: pretraceConsent,
+ wait_for_update: 500
+ });
+ gtag('js', new Date());
+ gtag('config', 'G-1CVH8YY3KS');
+</script>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+ {
+ "@type": "ListItem",
+ "position": 1,
+ "name": "Home",
+ "item": "https://pretrace.com/"
+ },
+ {
+ "@type": "ListItem",
+ "position": 2,
+ "name": "Solutions",
+ "item": "https://pretrace.com/solutions"
+ }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pretrace.com/"},{"@type":"ListItem","position":2,"name":"Engineering Services","item":"https://pretrace.com/services"}]}
+</script>
+</head>
+<body class="page-solutions">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+ <div class="container header-inner">
+ <a href="/" class="brand"><img decoding="async" src="assets/img/logo.webp" alt="Pretrace logo" width="147" height="44"></a>
+ <nav class="main-nav" id="primary-nav" aria-label="Main navigation">
+ <ul>
+ <li class="has-dropdown">
+ <a href="/products" aria-haspopup="true" aria-expanded="false" aria-controls="products-menu">Products</a>
+ <div class="dropdown" id="products-menu">
+ <a href="/products">All Products</a>
+ <a href="/products/tc56-vehicle-tracker">TC56 <small>Vehicle Tracker</small></a>
+ <a href="/products/tc58-obd-tracker">TC58 <small>OBD Tracker</small></a>
+ <a href="/products/tc59-shark-fin-tracker">TC59 <small>Shark-Fin Tracker</small></a>
+ <a href="/products/tc86-asset-tracker">TC86 <small>Industrial Asset Tracker</small></a>
+ <a href="/products/tc88-ip68-tracker">TC88 <small>IP68 Asset Tracker</small></a>
+ </div>
+ </li>
+ <li class="has-dropdown">
+ <a href="/solutions" aria-current="page" aria-haspopup="true" aria-expanded="false">Solutions</a>
+ <div class="dropdown wide" id="solutions-menu">
+ <a href="/solutions/fleet-telematics">Fleet &amp; Vehicle Telematics</a>
+ <a href="/solutions/industrial-asset-tracking">Industrial Asset Tracking</a>
+ <a href="/solutions/equipment-rental-tracking">Equipment Rental Tracking</a>
+ <a href="/solutions/cold-chain-logistics">Cold Chain &amp; Logistics</a>
+ </div>
+ </li>
+ <li class="has-dropdown">
+ <a href="/services" aria-haspopup="true" aria-expanded="false" aria-controls="services-menu">Services</a>
+ <div class="dropdown wide" id="services-menu">
+ <a href="/services">Engineering Services</a>
+ <a href="/services/white-label-gps-tracking-platform">White-Label Platform</a>
+ </div>
+ </li>
+ <li><a href="/about">About</a></li>
+        <li><a href="/contact">Contact</a></li>
+ <li><a href="/contact?intent=quote" class="nav-cta">Get a Quote</a></li>
+ </ul>
+ </nav>
+ <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+ </div>
+</header>
+<main id="main">
+
+<section class="page-hero ph-dev tall">
+  <div class="container">
+    <h1>Custom GPS Tracking Development &amp; Engineering Services</h1>
+    <p>Engineering work starts from a tracker that already ships in volume. We change the enclosure, the interfaces, the firmware or the platform around it, so a project does not begin at a blank sheet and the base unit stays serviceable.</p>
+    <div class="hero-actions" style="margin-top:26px;margin-bottom:0">
+      <a href="/contact?intent=project" class="btn btn-primary">Discuss Your Project</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ENGINEERING SERVICES ================= -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Services</span>
+      <h2>Engineering Services</h2>
+      <p>Six lines of work, each scoped and quoted separately. A standard product can be bought without any of them.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card" data-reveal>
+        <h3>Hardware Development</h3>
+        <p>Enclosure, mechanics, antenna tuning and power architecture for an application the catalogue does not cover.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3>Embedded Firmware</h3>
+        <p>Report schedules, alarm rules, sensor handling, offline logging and OTA updates, specified against the released firmware.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3>Sensor and I/O Integration</h3>
+        <p>Temperature, PT100, level, distance, leak and rotation sensors wired into existing inputs and characterised on the bench.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3>Protocol and Payload Integration</h3>
+        <p>TCP/UDP, MQTT or HTTP delivery into your broker or IoT cloud, with payload specification and provisioning notes handed over.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3>White-Label Platform</h3>
+        <p>Web portal and mobile apps under your brand and domain, with your own provisioning and support flow.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3>Certification Support</h3>
+        <p>Documentation, samples and pre-test support for your own CE, FCC or ATEX application. Pretrace does not certify the client's installation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STARTING POINTS ================= -->
+<section class="section section-soft" id="starting-point">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Base Models</span>
+      <h2>Standard Trackers as the Starting Point</h2>
+      <p>Three units carry most project work. Each keeps its published specification; the project changes sit on top of it.</p>
+    </div>
+    <div class="grid-3">
+      <a class="card" href="/products/tc56-vehicle-tracker" data-reveal>
+        <h3>TC56 Vehicle Tracker</h3>
+        <p>Hard-wired vehicle unit with digital and analog inputs, outputs and dual RS485 — the usual base for fleet and equipment projects.</p>
+        <span class="product-link">View TC56 &rarr;</span>
+      </a>
+      <a class="card" href="/products/tc86-asset-tracker" data-reveal>
+        <h3>TC86 Industrial Asset Tracker</h3>
+        <p>Long-life battery asset tracker in IP66, available across cellular, LPWAN and satellite — the base for sensor-heavy deployments.</p>
+        <span class="product-link">View TC86 &rarr;</span>
+      </a>
+      <a class="card" href="/products/tc88-ip68-tracker" data-reveal>
+        <h3>TC88 IP68 Asset Tracker</h3>
+        <p>Sealed IP68 unit for submerged or washed-down assets — the base for outdoor, marine and tank-mounted projects.</p>
+        <span class="product-link">View TC88 &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HARDWARE ================= -->
+<section class="section" id="hardware">
+  <div class="container">
+    <div class="sol-row">
+      <div class="art" data-reveal>
+        <img sizes="(max-width: 1024px) 100vw, 520px" srcset="assets/img/hardware-development-400w.webp 400w, assets/img/hardware-development-800w.webp 800w" src="assets/img/hardware-development-800w.webp" width="800" height="533" alt="Hardware development for GPS trackers" loading="lazy" decoding="async">
+      </div>
+      <div data-reveal>
+        <span class="eyebrow">Hardware</span>
+        <h2>Hardware Engineering</h2>
+        <p>A tracker is designed around the place it has to work in: a cylinder yard, a refrigerated trailer, an excavator on a muddy site. That decision drives the enclosure, the antenna, the power source and the sensor set.</p>
+        <div class="glance" style="margin-top:22px">
+          <div><strong>Enclosure and mechanics</strong><span>IP66 or IP68 sealing, mounting, connector layout</span></div>
+          <div><strong>Electronics</strong><span>GNSS and cellular design, antenna tuning, sensor front-ends</span></div>
+          <div><strong>Power</strong><span>Primary cell, wireless charging or 11.2–36 V DC input</span></div>
+        </div>
+        <p style="margin-top:22px"><strong>Project deliverables:</strong> 3D and 2D mechanical drawings, PCB layout documentation, a bill of materials, a prototype batch for field testing and the production test procedure.</p>
+        <a href="/contact?intent=oem" class="btn btn-primary" style="margin-top:8px">Discuss a Hardware Project</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FIRMWARE ================= -->
+<section class="section section-soft" id="firmware">
+  <div class="container">
+    <div class="sol-row rev">
+      <div class="art" data-reveal>
+        <img sizes="(max-width: 1024px) 100vw, 520px" srcset="assets/img/software-development-400w.webp 400w, assets/img/software-development-800w.webp 800w" src="assets/img/software-development-800w.webp" width="800" height="533" alt="Firmware development workspace" loading="lazy" decoding="async">
+      </div>
+      <div data-reveal>
+        <span class="eyebrow">Firmware</span>
+        <h2>Firmware Engineering</h2>
+        <p>A gas-cylinder tracker reporting twice a day and a rental machine tracker catching every engine start can be the same board with different logic: report scheduling, alarm rules, event filtering and power budgeting.</p>
+        <ul class="check-list" style="margin-top:18px">
+          <li><span class="tick">&#10003;</span><span>Report schedules from 10 minutes to 12 hours, plus event-triggered reports</span></li>
+          <li><span class="tick">&#10003;</span><span>Alarm rules for geo-fence, movement, removal, power cut, low battery and sensor thresholds</span></li>
+          <li><span class="tick">&#10003;</span><span>Sensor handling for temperature, humidity, PT100, level, distance, leak and rotation</span></li>
+          <li><span class="tick">&#10003;</span><span>Offline logging and re-transmission of positions missed during coverage gaps</span></li>
+          <li><span class="tick">&#10003;</span><span>OTA updates and remote parameter changes after the fleet is in the field</span></li>
+        </ul>
+        <p style="margin-top:6px"><strong>Project deliverables:</strong> a firmware specification signed off before coding, the release binary, a parameter reference and a test report against the agreed behaviours.</p>
+        <a href="/contact?intent=firmware" class="btn btn-primary" style="margin-top:14px">Discuss a Firmware Project</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ENGAGEMENT MODELS ================= -->
+<section class="section" id="models">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Engagement</span>
+      <h2>Engagement Models</h2>
+      <p>Three ways a project starts. OEM and ODM describe the commercial mode, not a separate company identity.</p>
+    </div>
+    <div class="pillar-grid">
+      <div class="pillar" data-reveal>
+        <span class="num">Derivative ODM</span>
+        <h3>Standard Product Adaptation</h3>
+        <p>Take an existing model and change the parts that matter: firmware, branding, packaging, connector or sensor option.</p>
+        <ul class="deliv">
+          <li>Sample units within weeks</li>
+          <li>Your logo on device, packaging and manuals</li>
+          <li>Lowest engineering cost and risk</li>
+        </ul>
+        <a href="/products/tc86-asset-tracker" class="more">Start from the TC86 &rarr;</a>
+      </div>
+      <div class="pillar" data-reveal>
+        <span class="num">Full OEM</span>
+        <h3>Project Development</h3>
+        <p>A new device for an application the catalogue does not cover: new enclosure, new sensor set, new power architecture.</p>
+        <ul class="deliv">
+          <li>Industrial design and mechanical engineering</li>
+          <li>Custom PCBA and antenna design</li>
+          <li>Certification planning with the test house</li>
+        </ul>
+        <a href="/contact?intent=oem" class="more">Scope a project &rarr;</a>
+      </div>
+      <div class="pillar" data-reveal>
+        <span class="num">White-Label</span>
+        <h3>Platform Delivery</h3>
+        <p>A tracking service presented under your brand, with your pricing, support flow and sub-account structure.</p>
+        <ul class="deliv">
+          <li>Portal and apps with your identity</li>
+          <li>Customer and sub-customer accounts</li>
+          <li>API and data export options</li>
+        </ul>
+        <a href="/services/white-label-gps-tracking-platform" class="more">Platform scope &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="section section-soft" id="process">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Process</span>
+      <h2>Project Process</h2>
+      <p>Most projects start from an existing platform, which is why the first prototype usually lands in weeks rather than quarters.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="st-no">1</div>
+        <h3>Requirement</h3>
+        <p>Application, environment, connectivity, sensors, target markets and annual volume. A one-page brief is enough to start.</p>
+        <div class="st-when">Week 0</div>
+      </div>
+      <div class="step">
+        <div class="st-no">2</div>
+        <h3>Feasibility and Proposal</h3>
+        <p>We confirm what can be reused, what must be designed, and what it costs. You get a scope, a price and a schedule in writing.</p>
+        <div class="st-when">1–2 weeks</div>
+      </div>
+      <div class="step">
+        <div class="st-no">3</div>
+        <h3>Prototype</h3>
+        <p>Enclosure, PCBA and firmware for the agreed behaviour. You test the units against the real application and we iterate.</p>
+        <div class="st-when">4–8 weeks</div>
+      </div>
+      <div class="step">
+        <div class="st-no">4</div>
+        <h3>Pilot and Certification</h3>
+        <p>A small field batch proves the design under real conditions while certification is prepared with the test house.</p>
+        <div class="st-when">4–8 weeks</div>
+      </div>
+      <div class="step">
+        <div class="st-no">5</div>
+        <h3>Production Coordination</h3>
+        <p>Production test fixtures, acceptance criteria and repeat ordering with qualified manufacturing partners, under Pretrace release inspection.</p>
+        <div class="st-when">From PO</div>
+      </div>
+    </div>
+    <p class="spec-note" style="max-width:820px"><strong>About these timelines:</strong> the ranges above are typical for a project based on an existing Pretrace platform. A new industrial design, radio module or sensor front-end adds engineering time; the revised schedule is stated in the proposal.</p>
+  </div>
+</section>
+
+<!-- ================= CERTIFICATION ================= -->
+<section class="section" id="certification">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Compliance</span>
+      <h2>Certification Scope</h2>
+      <p>Who applies, who holds the file, and what we hand over when the buyer runs the approval.</p>
+    </div>
+    <div class="table-wrap" style="overflow-x:auto" tabindex="0" role="region" aria-label="Scrollable table">
+      <table class="spec-table">
+        <thead><tr><th scope="col">Approval</th><th scope="col">Applicant</th><th scope="col">What Pretrace provides</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">CE (EMC and radio)</th><td>Pretrace, as manufacturer of record</td><td>Technical file, test reports and declaration of conformity for the model. Private-label buyers can have certificates issued in their name.</td></tr>
+          <tr><th scope="row">FCC</th><td>Buyer, or Pretrace on request</td><td>Pre-compliance testing, samples and the radio documentation the test house requires.</td></tr>
+          <tr><th scope="row">IP66 / IP68</th><td>Pretrace</td><td>Ingress test report per model, with the test depth and duration stated on the report.</td></tr>
+          <tr><th scope="row">ATEX</th><td>Client or site operator</td><td>Hardware configuration and documentation support. Pretrace does not certify the device for hazardous areas.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MANUFACTURING ================= -->
+<section class="section section-soft" id="manufacturing">
+  <div class="container">
+    <div class="split">
+      <div data-reveal>
+        <span class="eyebrow">Production</span>
+        <h2>Production Arrangement</h2>
+        <p>Pretrace is the manufacturer of record for CE marking and IP testing on its products. Small volumes are produced in-house; volume orders are produced with qualified manufacturing partners under Pretrace production coordination, with tooling, test procedure and acceptance criteria held by Pretrace.</p>
+        <a href="/about#manufacturing" class="btn btn-outline" style="margin-top:10px">Manufacturing detail</a>
+      </div>
+      <div class="art" data-reveal>
+        <img sizes="(max-width: 1024px) 100vw, 520px" srcset="assets/img/warehouse-500w.webp 500w, assets/img/warehouse-1000w.webp 1000w" src="assets/img/warehouse-1000w.webp" width="1000" height="667" alt="Trackers packed for shipment" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXAMPLES ================= -->
+<section class="section" id="examples">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Examples</span>
+      <h2>Project Examples</h2>
+      <p>Two engineering projects that stayed on a standard base.</p>
+    </div>
+    <div class="grid-2">
+      <div class="card" data-reveal>
+        <h3>Gas Cylinder Fleet: 12-Hour Reporting</h3>
+        <p>TC86-N4 configured for a 12-hour report interval with a reduced wake profile, plus the hardware documentation the operator's ATEX assessment required. No new enclosure, no new radio design.</p>
+        <p class="dim" style="font-size:14px;color:#5f5f5f">Result: daily fleet visibility on a primary cell, in a hazardous-area deployment led by the operator.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3>Rental Machines: Engine-Hour Metering</h3>
+        <p>TC56 firmware change to timestamp engine start and stop, accumulate runtime per hire, and report a geo-fence alarm when a machine leaves the agreed site.</p>
+        <p class="dim" style="font-size:14px;color:#5f5f5f">Result: hire time invoiced from machine use rather than a paper log, running since 2016.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section section-soft" id="faq">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Support</span>
+      <h2>Engineering Services FAQ</h2>
+    </div>
+    <div class="faq">
+      <details class="faq-item">
+        <summary>What can be customised on an existing tracker?</summary>
+        <div class="faq-a"><p>Enclosure colour, printing and connector or cable options; the sensor set; the radio variant (LTE, Cat M, NB-IoT, NTN satellite or LoRaWAN); and the reporting interval, alarm logic and power profile in firmware. Packaging, labels and documentation carry your brand.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Do we have to fund a new design from scratch?</summary>
+        <div class="faq-a"><p>No. Most projects start from one of the five production families and change only what the application needs. A new enclosure is justified when the form factor, ingress protection or mounting demands it, not by default.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Who owns the product and the brand?</summary>
+        <div class="faq-a"><p>The product ships under your brand: your logo, model name, packaging and manuals. Pretrace stays behind it as the engineering and production partner and does not appear on the device or in the documentation.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>What is the minimum order quantity?</summary>
+        <div class="faq-a"><p>It depends on the model and how far the change goes — a firmware parameter set starts lower than new tooling. We state the MOQ together with the price once the scope is fixed.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>How long does a project take?</summary>
+        <div class="faq-a"><p>The sequence is specification freeze, prototype, validation, certification, then production coordination. Certification scope usually sets the calendar; we give a dated plan once the specification is frozen.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Can the tracker report to our own platform?</summary>
+        <div class="faq-a"><p>Yes. Devices report over TCP/UDP, MQTT or HTTP, and LoRaWAN variants join a standard network server. We hand over the payload specification, provisioning notes and command reference — AWS IoT, Tuya and The Things Stack included.</p></div>
+      </details>
+    </div>
+    <p class="faq-foot">Need the payload specification or provisioning guide? <a href="/contact?intent=integration">Request integration documentation</a></p>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="cta-section">
+  <div class="cta-band" data-reveal>
+    <div class="container">
+      <h2>Discuss Your Project</h2>
+      <p>Send the application, the target markets and the volume you have in mind. We reply with a device recommendation and a scope estimate.</p>
+      <a href="/contact?intent=project" class="btn btn-white">Discuss Your Project &rarr;</a>
+      <p class="cta-sub"><a href="/products">Standard product range &rarr;</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+ <div class="container">
+ <div class="footer-grid">
+ <div class="footer-brand">
+ <img decoding="async" loading="lazy" src="assets/img/footer-logo.webp" alt="Pretrace logo" width="133" height="40">
+ <p>Pretrace Technology develops and supplies GPS tracking devices with GNSS positioning for vehicles, assets and fleets, with hardware and firmware adaptation plus white-label platform services for project work.</p>
+ </div>
+ <div class="footer-col">
+ <h4>Products</h4>
+ <a href="/products">All products</a>
+ <a href="/products/tc56-vehicle-tracker">TC56 Vehicle Tracker</a>
+ <a href="/products/tc58-obd-tracker">TC58 OBD Tracker</a>
+ <a href="/products/tc59-shark-fin-tracker">TC59 Shark-Fin Tracker</a>
+ <a href="/products/tc86-asset-tracker">TC86 Asset Tracker</a>
+ <a href="/products/tc88-ip68-tracker">TC88 IP68 Tracker</a>
+ </div>
+ <div class="footer-col">
+ <h4>Solutions &amp; Services</h4>
+ <a href="/solutions">Tracking solutions</a>
+ <a href="/services">Engineering services</a>
+ </div>
+ <div class="footer-col">
+ <h4>Get In Touch</h4>
+ <ul class="footer-contact">
+ <li><span class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span>8A, Weiye Building, Minzhi Rd., Longhua, Shenzhen, China 518131</span></li>
+ <li><span class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><a href="tel:+8675523156001">+86 755 23156001</a></li>
+ <li><span class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span><a href="mailto:info@pretrace.com">info@pretrace.com</a></li>
+ </ul>
+ </div>
+ </div>
+ <div class="footer-bottom">
+ <span>&copy; <span id="year">2026</span> Pretrace Technology. All rights reserved. &nbsp;|&nbsp; <a href="/privacy">Privacy Policy</a> &nbsp;|&nbsp; <a href="/terms">Terms of Use</a> &nbsp;|&nbsp; <a href="https://beginsense.com" target="_blank" rel="noopener">BeginSense</a> &mdash; A Division of Pretrace Technology</span>
+ </div>
+ </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script>if(location.protocol==='file:'){var s=document.createElement('script');s.src='js/local-preview.js';document.head.appendChild(s);}</script>
+</body>
+</html>

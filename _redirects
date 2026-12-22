@@ -1,0 +1,5 @@
+
+
+# Clean URLs and legacy paths
+/services/odm-development  /services  301
+/services/odm-development/ /services  301
